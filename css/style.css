@@ -1,0 +1,139 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Red Hat Display", sans-serif;
+    background-color: hsl(225, 100%, 94%);
+    background-image: url(../images/pattern-background-desktop.svg);
+    background-repeat: no-repeat;
+    background-size: 100%;
+}
+
+.card {
+    margin: 50px auto;
+    width: 400px;
+    background-color: white;
+    overflow: hidden;
+    border-radius: 20px;
+}
+
+@media (max-width: 380px) {
+    .card {
+        width: 320px;
+    }
+}
+
+.card .pic {
+    height: 195px;
+}
+
+@media (max-width: 380px) {
+    .card .pic {
+        height: 156px;
+    }
+
+}
+
+.card .pic img {
+    width: 400px;
+}
+
+@media (max-width: 380px) {
+    .card .pic img {
+        width: 320px;
+    }
+}
+
+.card .txt {
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+@media (max-width: 380px) {
+    .card .txt {
+        padding: 30px;
+    }
+}
+
+.card .txt h1 {
+    color: hsl(223, 47%, 23%);
+    margin: 0;
+    font-weight: 700;
+}
+
+@media (max-width: 380px) {
+    .card .txt h1 {
+        font-size: 25px;
+    }
+}
+
+.card .txt p {
+    font-size: 16px;
+    color: hsl(224, 23%, 55%);
+}
+
+.card .txt .info {
+    background-color: hsl(225, 100%, 98%);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    padding: 15px 20px;
+    position: relative;
+}
+
+.card .txt .info img {
+    width: 36px;
+    margin-right: 20px;
+}
+
+.card .txt .info .price h5 {
+    margin: 0;
+}
+
+.card .txt .info .price span {
+    color: hsl(224, 23%, 55%);
+    font-size: 14px;
+}
+
+.card .txt .info a {
+    position: absolute;
+    right: 20px;
+    color: hsl(245, 75%, 52%);
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.card .txt .info a:hover {
+    text-decoration: none;
+    color: hsl(244.92deg 100% 74.35%);
+}
+
+.card .txt .process {
+    text-decoration: none;
+    color: white;
+    background-color: hsl(245, 75%, 52%);
+    border-radius: 10px;
+    padding: 15px;
+    margin-top: 25px;
+    margin-bottom: 25px;
+    box-shadow: 0 10px 50px -15px hsl(245, 75%, 52%);
+    font-weight: 700;
+}
+
+.card .txt .process:hover {
+    background-color: hsl(244.92deg 100% 74.35%);
+}
+
+.card .txt .cancel {
+    color: hsl(224, 23%, 55%);
+    text-decoration: none;
+    font-weight: 700;
+    font-size: 14px;
+}
+
+.card .txt .cancel:hover {
+    color: hsl(223, 47%, 23%);
+}
